@@ -12,18 +12,20 @@ This project contains 3847's robot code for the 2023 CHARGED UP game presented b
 
 * Robot code from last season: [2022](https://github.com/Spectrum3847/Infrared-2022)
 
-
-![CHARGED_UP_Logo](https://user-images.githubusercontent.com/59711678/214379484-0b39fea7-25cc-4ac2-839b-4ddd15eeb5cd.png)
-![CHARGED_UP_Logo_Horiz_RGB_FullColorReverse](https://user-images.githubusercontent.com/59711678/214379533-bd350d54-b3a4-404f-a233-59858dda14d5.png)
-![CHARGED_UP_Logo_Horiz_RGB_OneColor](https://user-images.githubusercontent.com/59711678/214379560-75e29b0e-c4e8-4b8c-9976-7d4c4b294cd5.png)
-
-
 Thank you to our Sponsors:
+
 [St. Agnes Academy](https://www.st-agnes.org/)
+
 [Strake Jesuit College Preparatory](https://www.strakejesuit.org/)
+
 [REV Robotics](https://www.revrobotics.com/)
+
 [Gene Haas Foundation](https://ghaasfoundation.org/)
+
 [Texas Workforce Commission](https://www.twc.texas.gov/)
+
 [Solarcraft Inc.](https://solarcraft.net/)
+
 [Analog Devices](https://www.analog.com/en/index.html)
 
+![CHARGED_UP_Logo](https://user-images.githubusercontent.com/59711678/214379533-bd350d54-b3a4-404f-a233-59858dda14d5.png)
