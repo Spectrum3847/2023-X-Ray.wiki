@@ -2,7 +2,7 @@
 
 
 
-This project contains 3847's robot code for the 2023 CHARGED UP game presented by the Gene Haas Foundation. See also:
+This project contains 3847 Spectrum's robot code for the 2023 CHARGED UP game presented by the Gene Haas Foundation. See also:
 
 * Our #OpenAlliance [build thread](https://chiefdelphi.org) on Chief Delphi.
 
